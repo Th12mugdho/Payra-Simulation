@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a reproducible simulation or controller problem
+title: "[Bug]: "
+body:
+  - type: textarea
+    attributes:
+      label: Environment
+      description: Ubuntu, PX4 commit/tag, Gazebo version, repository commit, model profile.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected vs actual behavior
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Logs
+      description: Remove credentials/private data before posting.

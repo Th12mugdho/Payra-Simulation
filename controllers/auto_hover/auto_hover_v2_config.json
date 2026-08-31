@@ -1,0 +1,23 @@
+{
+  "camera_topic": "/fusion_hexa/landing_camera/image",
+  "target_marker_id": 33,
+  "marker_size_m": 1.0,
+  "horizontal_fov_rad": 1.3962634,
+  "connection": "udp://:14540",
+  "detection_confirm_s": 0.3,
+  "marker_loss_timeout_s": 0.5,
+  "deadband_x": 0.025,
+  "deadband_y": 0.025,
+  "center_tolerance_x": 0.04,
+  "center_tolerance_y": 0.04,
+  "center_confirm_s": 0.7,
+  "kp_x": 0.75,
+  "kp_y": 0.75,
+  "max_speed_m_s": 0.55,
+  "max_accel_m_s2": 0.45,
+  "filter_alpha": 0.25,
+  "forward_sign": -1.0,
+  "right_sign": 1.0,
+  "control_rate_hz": 20,
+  "display": true
+}

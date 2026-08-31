@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Fusion Hexa in research or education, please cite the repository and the exact release tag."
+title: "Fusion Hexa: PX4 + Gazebo Hexacopter Simulation"
+type: software
+version: 0.1.0
+date-released: 2026-09-01
+license: MIT
+repository-code: "https://github.com/REPLACE_ME/fusion-hexa-gazebo-open-source"
+authors:
+  - name: "Fusion Hexa Contributors"

@@ -1,0 +1,26 @@
+{
+  "project_version": "0.1.0",
+  "release_date": "2026-09-01",
+  "reference_environment": {
+    "ubuntu": "24.04 LTS",
+    "px4": "v1.17.0",
+    "gazebo": "Harmonic",
+    "python": "3.12",
+    "mavsdk_python": "3.17.2"
+  },
+  "aruco": {
+    "dictionary": "DICT_7X7_50",
+    "marker_id": 33,
+    "marker_size_m": 1.0
+  },
+  "profiles": [
+    "core",
+    "full"
+  ],
+  "missing_custom_plugin_sources": [
+    "libFusionHexaWinch.so",
+    "libFusionHexaRopeVisual.so",
+    "libFusionHexaWindComparison.so",
+    "libFusionHexaBoxStability.so"
+  ]
+}

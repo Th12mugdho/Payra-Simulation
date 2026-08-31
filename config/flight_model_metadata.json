@@ -1,0 +1,107 @@
+{
+  "mass_kg": 5.575,
+  "base_mass_kg": 5.425,
+  "rotor_mass_kg_each": 0.025,
+  "inertia_kg_m2": {
+    "ixx": 0.267,
+    "iyy": 0.281,
+    "izz": 0.454
+  },
+  "cg_z_m": -0.03,
+  "motor_constant": 2.5e-05,
+  "moment_constant": 0.02,
+  "max_rot_velocity_rad_s": 1000.0,
+  "px4_airframe": 7001,
+  "motors": [
+    {
+      "motor": 0,
+      "physical_mesh": 0,
+      "gazebo_xyz_m": [
+        0.568803,
+        0.00269,
+        0.121374
+      ],
+      "turning_direction": "cw",
+      "px4_xyz_frd_m": [
+        0.568803,
+        -0.00269,
+        -0.151374
+      ]
+    },
+    {
+      "motor": 1,
+      "physical_mesh": 3,
+      "gazebo_xyz_m": [
+        -0.568299,
+        0.006429,
+        0.137707
+      ],
+      "turning_direction": "ccw",
+      "px4_xyz_frd_m": [
+        -0.568299,
+        -0.006429,
+        -0.167707
+      ]
+    },
+    {
+      "motor": 2,
+      "physical_mesh": 2,
+      "gazebo_xyz_m": [
+        -0.282921,
+        -0.492061,
+        0.13333
+      ],
+      "turning_direction": "cw",
+      "px4_xyz_frd_m": [
+        -0.282921,
+        0.492061,
+        -0.16333
+      ]
+    },
+    {
+      "motor": 3,
+      "physical_mesh": 5,
+      "gazebo_xyz_m": [
+        0.283356,
+        0.497099,
+        0.134503
+      ],
+      "turning_direction": "ccw",
+      "px4_xyz_frd_m": [
+        0.283356,
+        -0.497099,
+        -0.164503
+      ]
+    },
+    {
+      "motor": 4,
+      "physical_mesh": 1,
+      "gazebo_xyz_m": [
+        0.287331,
+        -0.499849,
+        0.13195
+      ],
+      "turning_direction": "ccw",
+      "px4_xyz_frd_m": [
+        0.287331,
+        0.499849,
+        -0.16195
+      ]
+    },
+    {
+      "motor": 5,
+      "physical_mesh": 4,
+      "gazebo_xyz_m": [
+        -0.287501,
+        0.496051,
+        0.135591
+      ],
+      "turning_direction": "cw",
+      "px4_xyz_frd_m": [
+        -0.287501,
+        -0.496051,
+        -0.165591
+      ]
+    }
+  ]
+}

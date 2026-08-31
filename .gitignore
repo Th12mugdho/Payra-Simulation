@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build output
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.o
+*.so
+
+# Runtime/generated
+*.bak
+*.backup.*
+*.fusion_hexa_backup_*
+vision_captures/
+captures/
+*.log
+core.*
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+.config/
+winch_gamepad.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

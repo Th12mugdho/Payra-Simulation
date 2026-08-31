@@ -1,0 +1,2 @@
+# Fallback only when the Ubuntu OpenCV build does not expose cv2.aruco.
+opencv-contrib-python>=4.8,<6
