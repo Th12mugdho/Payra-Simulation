@@ -15,7 +15,7 @@ int main(int argc, char **argv)
   const std::string topic =
     argc > 1
       ? argv[1]
-      : "/model/fusion_hexa_0/winch/cmd_vel";
+      : "/model/payra_0/winch/cmd_vel";
 
   gz::transport::Node node;
 

@@ -16,7 +16,7 @@ CMakeFiles/
 # Runtime/generated
 *.bak
 *.backup.*
-*.fusion_hexa_backup_*
+*.payra_backup_*
 vision_captures/
 captures/
 *.log
@@ -34,3 +34,6 @@ winch_gamepad.json
 .idea/
 .DS_Store
 Thumbs.db
+
+# Claude Code
+.claude/

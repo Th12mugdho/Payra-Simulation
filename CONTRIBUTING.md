@@ -1,6 +1,6 @@
 # Contributing
 
-Contributions are welcome, especially clean-room recovery/reimplementation of the missing Gazebo payload plugins, reproducibility testing, parameter identification, and documentation corrections.
+Contributions are welcome, especially re-implementations of the [missing Gazebo plugins](docs/LIMITATIONS.md#missing-gazebo-plugins), reproducibility testing, parameter identification, and documentation corrections.
 
 ## Development rules
 

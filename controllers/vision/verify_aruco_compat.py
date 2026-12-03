@@ -19,7 +19,7 @@ px4_root = Path(os.environ.get("PX4_ROOT", str(Path.home() / "src/PX4-Autopilot"
 img_path = (
     px4_root
     / "Tools/simulation/gz/models"
-    / "fusion_hexa_landing_pad/materials/textures"
+    / "payra_landing_pad/materials/textures"
     / "aruco_landing_pad_id33.png"
 )
 

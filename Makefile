@@ -1,17 +1,27 @@
-.PHONY: deps python install-core install-full build-px4 build-winch preflight check
+.PHONY: help deps px4 python airframe plugins install-core install-A install-B preflight check
+
+help:
+	@echo "First-time setup:  make px4 deps python airframe plugins"
+	@echo "Choose a model:    make install-A | install-B | install-core"
+	@echo "Verify:            make preflight | check"
 
 deps:
 	./setup/install_project_dependencies.sh
+px4:
+	./setup/install_px4.sh
 python:
 	./setup/setup_python.sh
+airframe:
+	./setup/install_airframe.sh
+plugins:
+	./setup/build_plugins.sh
+	./setup/build_winch_bridge.sh
 install-core:
 	./setup/install_model.sh core
-install-full:
-	./setup/install_model.sh full
-build-px4:
-	$(MAKE) -C $${PX4_ROOT:-$$HOME/src/PX4-Autopilot} px4_sitl
-build-winch:
-	./setup/build_winch_bridge.sh
+install-A:
+	./setup/install_model.sh full A
+install-B:
+	./setup/install_model.sh full B
 preflight:
 	./scripts/preflight.sh
 check:

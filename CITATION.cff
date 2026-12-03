@@ -1,10 +1,18 @@
 cff-version: 1.2.0
-message: "If you use Fusion Hexa in research or education, please cite the repository and the exact release tag."
-title: "Fusion Hexa: PX4 + Gazebo Hexacopter Simulation"
+message: "If you use Payra in research or education, please cite this repository."
+title: "Payra: a non-landing, winch-based delivery drone simulation"
 type: software
-version: 0.1.0
-date-released: 2026-09-01
+version: 0.2.0
 license: MIT
-repository-code: "https://github.com/REPLACE_ME/fusion-hexa-gazebo-open-source"
+repository-code: "https://github.com/Th12mugdho/fusion-hexa-gazebo"
 authors:
-  - name: "Fusion Hexa Contributors"
+  - given-names: "Md. Tasneemul"
+    family-names: "Hassan"
+  - given-names: "Mahedi Hasan"
+    family-names: "Tamim"
+  - given-names: "Ahamad Sajid"
+    family-names: "Rejwan"
+  - given-names: "Fairooz Aniqa"
+    family-names: "Protiva"
+  - given-names: "Ziya Mohammad"
+    family-names: "Sayef Ullah"

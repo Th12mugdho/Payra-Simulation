@@ -2,10 +2,13 @@
 import asyncio
 import json
 import math
+import os
 import signal
 import threading
 import time
 from pathlib import Path
+
+APPROACH = os.environ.get("PAYRA_APPROACH", "B").upper()
 
 import cv2
 import numpy as np
@@ -137,7 +140,7 @@ async def main():
 
     print("")
     print("==============================================================")
-    print("DESIGN APPROACH B — DEDICATED ARUCO AUTO-HOVER V2 ACTIVE")
+    print(f"DESIGN APPROACH {APPROACH} — DEDICATED ARUCO AUTO-HOVER V2 ACTIVE")
     print("==============================================================")
     print("Camera       :", CFG["camera_topic"])
     print("Target       : DICT_7X7_50 / ID", CFG["target_marker_id"])
@@ -187,7 +190,7 @@ async def main():
             else:
                 cv2.putText(vis, "ID 33 SEARCHING", (20,40),
                             cv2.FONT_HERSHEY_SIMPLEX, 0.9, (0,0,255), 2)
-            cv2.imshow("Fusion Hexa - Dedicated ArUco Auto-Hover V2", vis)
+            cv2.imshow("Payra - Dedicated ArUco Auto-Hover V2", vis)
             if (cv2.waitKey(1) & 0xFF) in (27, ord('q')):
                 stop_flag = True
 

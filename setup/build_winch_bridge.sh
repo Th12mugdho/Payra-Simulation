@@ -5,4 +5,4 @@ BRIDGE="$ROOT/controllers/winch/bridge"
 rm -rf "$BRIDGE/build"
 cmake -S "$BRIDGE" -B "$BRIDGE/build" -DCMAKE_BUILD_TYPE=Release
 cmake --build "$BRIDGE/build" -j"$(nproc)"
-echo "Built: $BRIDGE/build/fusion_hexa_winch_pub"
+echo "Built: $BRIDGE/build/payra_winch_pub"

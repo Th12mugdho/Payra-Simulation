@@ -1,53 +1,32 @@
-# Winch / Payload Control
+# Winch
 
-## What is included
+The winch lowers the delivery box on a rope and reels it back in. It has three parts.
 
-The repository includes:
-
-- Linux joystick / evdev button discovery and mapping;
-- saved config in `~/.config/fusion_hexa/winch_gamepad.json`;
-- safety logic in `design_approach_B_winch_controller.py`;
-- a persistent Gazebo Transport publisher bridge built from `WinchPublisher.cc`;
-- the final supplied full SDF showing the expected winch-plugin configuration.
-
-## What is missing
-
-The actual Gazebo system plugin source that consumes `/model/fusion_hexa_0/winch/cmd_vel` and simulates tension/payout (`libFusionHexaWinch.so`) was not provided. The dynamic rope visualization plugin source is also absent. Therefore the public repository cannot reproduce the complete winch mechanics yet.
-
-## Build publisher bridge
+| Part | Location | Job |
+|---|---|---|
+| Winch plugin | `plugins/winch/` | Simulates the rope, drum and tension in Gazebo |
+| Controller | `controllers/winch/winch_controller.py` | Reads the gamepad and applies the safety rules |
+| Publisher bridge | `controllers/winch/bridge/` | Sends the controller's commands to Gazebo with low delay |
 
 ```bash
-./setup/build_winch_bridge.sh
+./setup/build_plugins.sh        # plugin
+./setup/build_winch_bridge.sh   # bridge; run_winch.sh also builds it when needed
 ```
 
-## Configure buttons
+## Topics
 
-```bash
-./scripts/setup_gamepad.sh
-```
+| Topic | Direction | Meaning |
+|---|---|---|
+| `/model/payra_0/winch/cmd_vel` | In | Speed in m/s. Positive lowers, negative raises. |
+| `/model/payra_0/winch/rope_length` | Out | Rope paid out, in metres |
+| `/model/payra_0/winch/tension` | Out | Rope tension, in newtons |
 
-The development mapping recorded in the supplied README was:
+The winch stops if it receives no command for 0.75 seconds. The rope length runs from 0.075 m to 10 m, and the speed is limited to 0.15 m/s. All of these are set in `models/payra/approach_*/model.full.sdf`.
 
-```text
-LOWER = 312
-RAISE = 313
-PAUSE = 304
-```
+## Safety rules
 
-The setup utility can detect and store a controller instead of relying on those exact codes.
+- Raising is always allowed.
+- Lowering needs the drone to be airborne and the box to have enough clearance above the ground.
+- If the controller loses the drone's position, lowering is blocked.
 
-## Grant current-session access
-
-```bash
-./scripts/grant_gamepad_access.sh
-```
-
-This uses `setfacl` on the configured `/dev/input/...` node. Device nodes can change after reconnect/reboot, so rerun the command when needed or install an appropriate udev rule for your specific controller.
-
-## Run
-
-```bash
-./scripts/run_winch.sh
-```
-
-The controller's documented target speed remains 0.12 m/s with responsive acceleration/deceleration logic. Its safety checks depend on SDF/plugin telemetry and must be revalidated when the missing physics plugin source is recovered.
+For gamepad setup, see [How to run](HOW_TO_RUN.md#3-set-up-the-gamepad).

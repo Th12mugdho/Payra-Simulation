@@ -1,4 +1,2 @@
-# Python dependency intentionally pinned to the version observed in the supplied
-# working auto-hover environment. Gazebo Python bindings are installed as Ubuntu
-# system packages and exposed to .venv via --system-site-packages.
+# Gazebo Python bindings come from Ubuntu packages (setup/install_project_dependencies.sh).
 mavsdk==3.17.2

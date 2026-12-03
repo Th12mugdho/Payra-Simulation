@@ -1,5 +1,5 @@
 {
-  "camera_topic": "/fusion_hexa/landing_camera/image",
+  "camera_topic": "/payra/landing_camera/image",
   "target_marker_id": 33,
   "marker_size_m": 1.0,
   "horizontal_fov_rad": 1.3962634,

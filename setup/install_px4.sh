@@ -17,4 +17,4 @@ bash "$PX4_ROOT/Tools/setup/ubuntu.sh" --no-nuttx
 echo
 echo "PX4 simulation toolchain installation completed."
 echo "A reboot/log-out may be required by the upstream setup."
-echo "Then build with: make -C '$PX4_ROOT' px4_sitl"
+echo "Next: ./setup/install_airframe.sh (adds the Payra airframe and builds PX4 SITL)"

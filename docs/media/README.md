@@ -1,6 +1,8 @@
-# Demo media
+# Demo videos
 
-- `demo_screenshot.jpg` — frame extracted from the supplied Design Approach B simulation recording, showing the dedicated ArUco view.
-- `demo.mp4` — recompressed, audio-free derivative of the supplied 295 s development recording for easier GitHub distribution.
+| File | Content |
+|---|---|
+| `approach_A/demo.mp4` | Design Approach A: active fan box |
+| `approach_B/demo.mp4` | Design Approach B: passive box |
 
-The original 84 MB recording is intentionally not committed to keep repository size lower. Confirm redistribution rights before public release.
+The full-quality Approach B video is on [YouTube](https://youtu.be/VV3mfUrWGZs). The videos here are smaller copies, stored with Git LFS.

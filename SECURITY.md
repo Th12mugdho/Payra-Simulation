@@ -2,9 +2,7 @@
 
 ## Secrets
 
-Never commit `.env`, app passwords, SMTP credentials, tokens, private keys, QGroundControl secrets, or device-specific authentication material. The historical development archive contained real `.env` files; the clean repository intentionally excludes them.
-
-If those credentials are still active, revoke/rotate them before publishing any historical archive.
+Never commit `.env`, app passwords, SMTP credentials, tokens, private keys, QGroundControl secrets, or device-specific authentication material.
 
 ## Input-device permissions
 

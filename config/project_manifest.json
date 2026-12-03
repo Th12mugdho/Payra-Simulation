@@ -1,0 +1,40 @@
+{
+  "project_version": "0.1.0",
+  "release_date": "2026-09-01",
+  "reference_environment": {
+    "ubuntu": "24.04 LTS",
+    "px4": "v1.17.0",
+    "gazebo": "Harmonic",
+    "python": "3.12",
+    "mavsdk_python": "3.17.2"
+  },
+  "aruco": {
+    "dictionary": "DICT_7X7_50",
+    "marker_id": 33,
+    "marker_size_m": 1.0
+  },
+  "profiles": [
+    "core",
+    "full"
+  ],
+  "missing_custom_plugin_sources": [
+    "libFusionHexaRopeVisual.so",
+    "libFusionHexaWindComparison.so",
+    "libFusionHexaBoxStability.so"
+  ],
+  "design_approaches": {
+    "A": {
+      "full_model": "models/payra/approach_A/model.full.sdf",
+      "payload_mesh": "models/payra/meshes/approach_A_box.stl",
+      "wind_stabilization": "active_fans"
+    },
+    "B": {
+      "full_model": "models/payra/approach_B/model.full.sdf",
+      "payload_mesh": "models/payra/meshes/payload_box.stl",
+      "wind_stabilization": "passive"
+    }
+  },
+  "core_model": "models/payra/model.core.sdf",
+  "px4_airframe": "px4/7001_gz_payra",
+  "winch_plugin": "plugins/winch"
+}
