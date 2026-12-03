@@ -196,15 +196,8 @@ payra/
 
 Final Year Design Project (EEE 499), Group 03, Department of Electrical and Electronic Engineering, **BRAC University**, 2026.
 
-| Member | Work |
-|---|---|
-| Md. Tasneemul Hassan | Gazebo world and payload physics |
-| Mahedi Hasan Tamim | Flight control and navigation |
-| Ahamad Sajid Rejwan | Computer vision |
-| Fairooz Aniqa Protiva | Power analysis and circuit design |
-| Ziya Mohammad Sayef Ullah | 3D design |
 
-**Supervisors:** Dr. A.K.M. Abdul Malek Azad, Ihteyaz Aqaeed Avash and Saif Ahmed Sunny.
+
 
 ## License
 
